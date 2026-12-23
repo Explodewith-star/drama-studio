@@ -42,3 +42,13 @@ class Checks(unittest.TestCase):
             self.assertRaises(ValueError,s.restore_check,dest,row)
             self.assertRaises(ValueError,s.check,r,dict(row,tree='bad'))
 
+
+    def test_import_refs(self):
+        import audit_refs as audit
+        refs={row['name']:audit.reference(row) for row in s.rows()}
+        self.assertEqual([len(refs[x]) for x in ('ArcReel','ComfyUI','WanGP')],[151,1032,24])
+        self.assertEqual(refs['ArcReel']['refs/heads/main'],'5a538e531d12d79f82242499576a2831e74541c4')
+        self.assertEqual(s.filehash(root/'docs/acceptance/ArcReel-s0-delta.bundle'),'f7decb2cc5023a9f5a85aef3d2379f607ea927f5b5e5d70dc73f8f6afc879c3e')
+        self.assertFalse(audit.compare(refs['WanGP'],{})['ok'])
+        self.assertFalse(audit.compare({'a':'x'},{'a':'y'})['ok'])
+        self.assertTrue(audit.compare({'a':'x'},{'a':'x','b':'y'})['ok'])

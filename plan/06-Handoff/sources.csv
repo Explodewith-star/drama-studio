@@ -1,8 +1,8 @@
 ﻿组件,上游地址,本地副本,发行版本,提交SHA,许可,本地依赖清单,权重摘要,LFS和子模块,恢复情况,远端状态,复核人
-ComfyUI,,,,,,,,,,,
-ArcReel,,,,,,,,,,,
+ComfyUI,https://github.com/Comfy-Org/ComfyUI.git,https://github.com/Explodewith-star/drama-comfyui.git,v0.49.3,a75193d3fb7218b5bc53d8be6f2542a6cbcc5def,GPL-3.0,requirements.txt | pyproject.toml,未下载,锁定树无子模块，未发现 LFS,离线恢复通过,GitHub 私有导入完成，桌面复核待办,云端 Codex
+ArcReel,https://github.com/ArcReel/ArcReel.git,https://github.com/Explodewith-star/drama-arcreel.git,v0.40.0,199a2831a976dd4f3d98f0ecb459f532adbfb6ae,AGPL-3.0 + NOTICE,pyproject.toml | uv.lock | frontend/pnpm-lock.yaml,未下载,锁定树无子模块，未发现 LFS,离线恢复通过,GitHub 私有导入完成，桌面复核待办,云端 Codex
 Wan2.2-5B,,,,,,,,,,,
-WanGP-reference,,,,,,,,,,,
+WanGP-reference,https://github.com/deepbeepmeep/WanGP.git,https://github.com/Explodewith-star/drama-wangp.git,snapshot 2026-12-23,57dacc42903f0e7e7bff46c771edf6f232d5a801,Community License 2.0,requirements.txt,未下载,锁定树无子模块，未发现 LFS,离线恢复通过,GitHub 私有导入完成，桌面复核待办,云端 Codex
 Character-Knowledge-Matrix,,,,,,,,,,,
 NetworkX,,,,,,,,,,,
 CanonTracker,,,,,,,,,,,

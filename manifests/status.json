@@ -4,8 +4,12 @@
   "owner": "Explodewith-star",
   "local_source": "verified",
   "bundle_restore": "verified",
-  "remote": "four_private_repositories_confirmed_import_requested",
+  "remote": "4_private_repositories_3_imports_complete",
   "windows": "not_run",
   "gpu": "not_run",
-  "next": "Verify private repositories, then desktop handover"
+  "next": "Desktop Git verification, hardware preflight and S1 shot 14 after deployment authorization",
+  "cloud_s0": "delivered",
+  "private_full_ref_check": "pending_desktop_git_auth",
+  "refs_to_check": 1207,
+  "remote_evidence": "docs/acceptance/github.json"
 }

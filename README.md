@@ -15,3 +15,14 @@
 本仓只保存制片资料、工作流、测试、契约和来源记录。第三方上游分别管理。模型、声音、定妆图与试拍视频不进 Git。桌面端使用 Leo 的完整 v1.1 执行包作为本地素材源，核对 [原件摘要](manifests/original-plan.sha256)。不要把整个解压目录拖进仓库。
 
 [变更记录](CHANGELOG.md) · [第三方说明](THIRD-PARTY-NOTICES.md) · [状态数据](manifests/status.json)
+
+## 私有工程导航
+
+| 仓库 | 用途 | 默认分支 | S0 基线 |
+|---|---|---|---|
+| [drama-studio](https://github.com/Explodewith-star/drama-studio) | 交接、计划、工作流与工具 | main | [进度](PROJECT_STATUS.md) |
+| [drama-comfyui](https://github.com/Explodewith-star/drama-comfyui) | 单卡生成 | master | [v0.49.3](https://github.com/Explodewith-star/drama-comfyui/tree/studio-main) |
+| [drama-arcreel](https://github.com/Explodewith-star/drama-arcreel) | 工作台 | main | [v0.40.0](https://github.com/Explodewith-star/drama-arcreel/tree/studio-main) |
+| [drama-wangp](https://github.com/Explodewith-star/drama-wangp) | 隔离对照与回退 | main | [对照快照](https://github.com/Explodewith-star/drama-wangp/commit/57dacc42903f0e7e7bff46c771edf6f232d5a801) |
+
+部署按锁定 SHA，首次恢复优先遵循根目录交接单。plan 内为 v1.1 参考手册，旧的公网克隆步骤在私仓就绪后不重复执行。

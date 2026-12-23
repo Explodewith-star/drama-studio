@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-23",
+  "drama_studio_import": {
+    "sha": "75ec2a8628ff6dc0322df1e41c7fc3f5febb3e4d",
+    "tree": "16f808abe5f6e2e94874b250ba9b4ca3aeb641fb"
+  },
+  "method": "GitHub Importer completion, repository metadata, paged branch names, UI tag counts, selected commit and blob IDs. Full private git ls-remote pending.",
+  "repositories": [
+    {
+      "repository": "Explodewith-star/drama-comfyui",
+      "visibility": "private",
+      "default_branch": "master",
+      "verified_refs": {
+        "master": "908b255d84823bcd8449ce149bdd1ef3706a6490",
+        "upstream-main": "908b255d84823bcd8449ce149bdd1ef3706a6490",
+        "develop": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+        "studio-main": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+        "v0.49.3": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def"
+      },
+      "branches": {
+        "repo": 1,
+        "n": 790,
+        "distinct": 790,
+        "missing": [],
+        "extra": [
+          "develop",
+          "studio-main",
+          "upstream-main"
+        ]
+      },
+      "tag_count": 245,
+      "sampled_blobs": {
+        "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "requirements.txt": "3c3fd7cca49ced887b9349008a233d9529ea8380"
+      }
+    },
+    {
+      "repository": "Explodewith-star/drama-arcreel",
+      "visibility": "private",
+      "default_branch": "main",
+      "verified_refs": {
+        "main": "5a538e531d12d79f82242499576a2831e74541c4",
+        "upstream-main": "53f3b20e5c011bd8777cefdea27e08c12727b52d",
+        "develop": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+        "studio-main": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+        "v0.40.0": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae"
+      },
+      "branches": {
+        "repo": 2,
+        "n": 84,
+        "distinct": 84,
+        "missing": [],
+        "extra": [
+          "ci/harden-1.0-release-workflows",
+          "dependabot/github_actions/actions-cee4f3707d",
+          "develop",
+          "fix/4549-orphan-asset-sheet-export",
+          "studio-main",
+          "upstream-main"
+        ]
+      },
+      "tag_count": 71,
+      "sampled_blobs": {
+        "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+        "NOTICE": "2f2a1841baf5d39834797cc4d4181213e48c47b7",
+        "LICENSES/GPL-3.0-or-later.txt": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "pyproject.toml": "dac8b5367069367ecabc109efa03bd3254e8b9a1"
+      }
+    },
+    {
+      "repository": "Explodewith-star/drama-wangp",
+      "visibility": "private",
+      "default_branch": "main",
+      "verified_refs": {
+        "main": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+        "upstream-main": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+        "develop": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+        "manager-v0.1.25": "16396dd8f8eb5839f914b634f96dd1807b085e50"
+      },
+      "branches": {
+        "repo": 3,
+        "n": 9,
+        "distinct": 9,
+        "missing": [],
+        "extra": [
+          "develop",
+          "upstream-main"
+        ]
+      },
+      "tag_count": 17,
+      "sampled_blobs": {
+        "LICENSE.txt": "8e51ce4143ab472e3835ccc5e5f3e71e385f8770",
+        "requirements.txt": "58a04f8d19b65d3a77fec38e9bacb9c597079c42"
+      }
+    }
+  ]
+}

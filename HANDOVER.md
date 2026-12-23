@@ -1,6 +1,22 @@
 # 给 Windows 桌面端 Codex 的交接单
 
-**起点**　先查 [项目进度](PROJECT_STATUS.md)、[未决事项](KNOWN_ISSUES.md) 与 [当前任务](CURRENT_TASK.md)。执行范围为 Leo 指定的 S0 本机恢复与 S1 首镜。不要凭云端源码验收自动部署。Windows 10 Pro 22H2、i7-13700KF、RTX 4080 16GB、32GB RAM，供电约 850W 未核实。
+**起点**　先查 [项目进度](PROJECT_STATUS.md)、[未决事项](KNOWN_ISSUES.md) 与 [当前任务](CURRENT_TASK.md)。云端已创建四个独立私仓并完成源码导入。收到 Leo 的本机部署任务后，先完成 S0 本机恢复，再做 S1 首镜。Windows 10 Pro 22H2、i7-13700KF、RTX 4080 16GB、32GB RAM，供电约 850W 未核实。
+
+## 0　进入正确的仓库
+
+已有克隆先核对 git remote -v、git status 和分支，保留未提交内容。首次接手时在授权的空父目录执行下面命令。GitHub 网页与 Windows Git 凭据分开，使用本机 Git 凭据管理器。不要把密钥粘贴进脚本或对话。
+
+```powershell
+git clone --branch main https://github.com/Explodewith-star/drama-studio.git
+if ($LASTEXITCODE) { throw 'Check GitHub account access' }
+Set-Location .\drama-studio
+git rev-parse HEAD
+git status --short --branch
+python -B scripts/audit_refs.py
+if ($LASTEXITCODE) { throw 'Record ref differences before using private copies' }
+```
+
+该命令会比对三个私库的 1,207 条来源引用，新增分支单列。云端已核对全部原始分支名称、标签数量和关键提交。目标机需要补全每个引用的 ID 比对。ArcReel 的 main 已领先锁定版本，ComfyUI 默认分支为 master，两个候选版本均有 studio-main。请用锁定 SHA。三份完整离线备份由 Leo 保管，适用独立恢复路径。历史差异见 [复核说明](docs/acceptance/README.md)。
 
 ## 1　恢复前核对
 
@@ -31,4 +47,9 @@ Write-Output $Sha
 
 ## 4　交还 Leo
 
-先交 14.mp4 原片、眼神和发饰观察、实际参数、显存与系统内存峰值、耗时、缺陷、复现与停机步骤。更新 [试拍单](plan/06-Handoff/PILOT.md) 副本和根目录进度，仅同步脱敏证据。收到首镜反馈后再扩展 16 和 17。更晚阶段见 [路线图](ROADMAP.md)。
+本机复核先记录主仓 HEAD、引用检查输出、源提交、工作流校验、驱动与可用磁盘，未生成镜头时按实际状态交接。试拍完成后先交 14.mp4 原片、眼神和发饰观察、实际参数、显存与系统内存峰值、耗时、缺陷、复现与停机步骤。更新 [试拍单](plan/06-Handoff/PILOT.md) 副本和根目录进度，仅同步脱敏证据。收到首镜反馈后再扩展 16 和 17。更晚阶段见 [路线图](ROADMAP.md)。
+
+
+## 5　每次同步
+
+在 develop 派生的任务分支提交脱敏记录。更新 PROJECT_STATUS.md、CURRENT_TASK.md、HANDOVER.md、TEST_REPORT.md 及 manifests/status.json。记录日期、执行人、工单、分支和提交、实际命令与退出码、产物摘要、已知问题及下一步。若遇到错误，保留原日志于外部 records 目录，仓库只收录脱敏摘要。已有任务先恢复状态，不重复提交推理。提交前确认暂存区没有媒体、令牌或模型，审核后合入 main。

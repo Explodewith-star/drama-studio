@@ -32,3 +32,7 @@ python -B scripts/check_license_changes.py --sources "$Work\sources" --only Comf
 ```
 
 默认 sync_upstream 仅查 HEAD。--fetch-review 只取到 refs/remotes/source-review 下，不推进主线。check_license_changes 对比该引用和基线，显示需人工核查的许可文件，不能保证发现所有文件头或外部条款。评估后才创建 upgrade 试验分支，记录许可、冒烟、内存和画质结果。
+
+## 首次接手时逐条复核
+
+在主仓运行 `python -B scripts/audit_refs.py`。只读访问三个私有仓库，无需下载工作树。用 Git 已有凭据检查 1,207 条分支和标签对象 ID。首次采集 1,204 条，另纳入 ArcReel 导入期间增加的两条分支和一个标签，并使用导入时的三个新版分支头。返回码 1 表示有缺失或移动，先按报告调查，不自动改写历史。新增开发分支仅列出。分支后续正常前进时也会报告变化。对已经克隆的私有裸库可指定 `--sources <目录>`，对单仓加 `--only ComfyUI`。原版离线包使用采集时的清单，ArcReel 增量见 [恢复说明](../docs/acceptance/README.md)。

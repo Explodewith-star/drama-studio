@@ -5,3 +5,4 @@
 - D03　WanGP 只做对照和回退。30 条盲评前不宣称等质。S2A 后再决定记忆与图计算组件纳管。Graphiti、CanonTracker 不进入首批。
 - D04　完整 ZIP 含私有录音与角色素材，原件留在 Leo 本机。仓库仅登记摘要与结构，使用外部工作区。Git 历史恢复和本机 GPU 冷启动独立验收。
 - D05　预留 upstream-main 表示首次捕获的上游默认分支提交。若上游已使用 main 且与部署版本不同，保留其历史。部署按明确 SHA，稳定线必要时使用 studio-main，永不覆盖上游已有分支。
+- D06　导入后 ArcReel 和 ComfyUI 默认分支分别恢复为 main、master。两者统一用 studio-main 保存选定基线，独立于默认上游和测试流程。WanGP 的 main 与对照提交相同。三个上游库均从锁定版本建立 develop。主仓 main 保存交付与记录，develop 为日后集成入口。
