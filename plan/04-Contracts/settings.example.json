@@ -1,0 +1,13 @@
+{
+  "engine": "comfyui",
+  "host_local_url": "http://127.0.0.1:8188",
+  "arcreel_base_url": "http://127.0.0.1:1241",
+  "real_gpu_enabled": false,
+  "paid_providers": false,
+  "max_gpu_jobs": 1,
+  "allow_profiles": [
+    "WF-005"
+  ],
+  "db_dsn_env": "DRAMA_DATABASE_URL",
+  "auto_retry_unknown": false
+}

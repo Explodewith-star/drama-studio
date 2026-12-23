@@ -1,0 +1,44 @@
+{
+  "project": "jade",
+  "branch": "screen",
+  "reveal": {
+    "old": 150,
+    "new": 155,
+    "villain": 112,
+    "audience": 112
+  },
+  "truth": "开启秘境",
+  "master": {
+    "world": 68,
+    "hero": 160,
+    "audience": 130
+  },
+  "owner": {
+    "before": "女主",
+    "after": "反派",
+    "from": 89,
+    "until": 180
+  },
+  "owner_cases": [
+    {
+      "ep": 89,
+      "action": "交接",
+      "expected": "REVIEW"
+    },
+    {
+      "ep": 92,
+      "action": "女主佩戴",
+      "expected": "REVIEW"
+    },
+    {
+      "ep": 105,
+      "action": "询问持有人",
+      "expected": "REVIEW"
+    },
+    {
+      "ep": 112,
+      "action": "反派寻找",
+      "expected": "REVIEW"
+    }
+  ]
+}

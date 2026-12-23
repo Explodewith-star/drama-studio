@@ -1,0 +1,14 @@
+{
+  "episodes": 5,
+  "shots_per_episode": 18,
+  "minutes_per_attempt": 4.2,
+  "attempts_per_accepted": 1.4,
+  "load_hours": 0.5,
+  "gpu_hours_per_day": 6,
+  "retained_mib_per_attempt": 80,
+  "extra_mib_per_episode": 350,
+  "peak_temp_gib": 12,
+  "safety_gib": 20,
+  "available_gib": 180,
+  "backup_copies_on_same_volume": 0
+}

@@ -1,0 +1,41 @@
+{
+  "note": "source descriptors only; freeze installed environment on Windows",
+  "files": [
+    {
+      "name": "ArcReel/pyproject.toml",
+      "sha256": "0e36af0fd8fc0afb43161fffc87d1b8f47b99db25d845d5e1ab918b10a1f593c",
+      "source_commit": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+      "installed": false
+    },
+    {
+      "name": "ArcReel/uv.lock",
+      "sha256": "69f0e797ab9c5d5d67ae129ff9595803a4dc51c1c894be343b8a2dd2a7141a9e",
+      "source_commit": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+      "installed": false
+    },
+    {
+      "name": "ArcReel/frontend/pnpm-lock.yaml",
+      "sha256": "28ea07cb9c6a085104ecf7b0b7c5feeb2ab140a454ef93619aef6da0bd49f9ca",
+      "source_commit": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+      "installed": false
+    },
+    {
+      "name": "WanGP/requirements.txt",
+      "sha256": "3d985a715af5fcc152ddb25f567c90c48ef7455772626b741231fc3bf60d5da2",
+      "source_commit": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+      "installed": false
+    },
+    {
+      "name": "ComfyUI/requirements.txt",
+      "sha256": "a765a002a90705e9a96bff5b5134dfae149077bde4b84d2130dcbfb5d148b6c3",
+      "source_commit": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+      "installed": false
+    },
+    {
+      "name": "ComfyUI/pyproject.toml",
+      "sha256": "ed3d14ba705e4660dd06386162465cb0a9364313343f8a12a025e1004485cdfc",
+      "source_commit": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+      "installed": false
+    }
+  ]
+}

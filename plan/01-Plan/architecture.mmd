@@ -1,0 +1,28 @@
+flowchart TD
+    U["Leo 制片人"] --> D["Dot 安安"]
+    U --> C["桌面端 Codex"]
+    D --> X["创作交接与 AI 工具接口"]
+    C --> X
+    X --> A["ArcReel"]
+    subgraph PLATFORM["已有平台能力"]
+        A --> P["项目与剧集管理"]
+        A --> F["分镜管理"]
+        A --> S["数字资产管理"]
+        A --> T["生产任务队列"]
+        A --> V["版本与剪辑管理"]
+    end
+    subgraph CUSTOM["剧情扩展与原生接入"]
+        M["Story Memory 长期剧情记忆"]
+        R["Story Dependency 剧情依赖分析"]
+        B["ArcReel 原生 ComfyUI 接口"]
+    end
+    P <--> M
+    F <--> R
+    S <--> R
+    T --> B
+    M --> DB[("PostgreSQL")]
+    R --> DB
+    B --> W["ComfyUI"]
+    W --> GPU["RTX 4080"]
+    GPU --> S
+    V --> E["成片交付"]

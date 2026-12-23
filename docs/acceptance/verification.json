@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-23T07:06:34.759607+00:00",
+  "action": "verify_sources",
+  "result": [
+    {
+      "name": "ArcReel",
+      "commit": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+      "fsck": "PASS",
+      "tree": "624b7e29695b952a608e8220c995a223357ebab5",
+      "heads": 78,
+      "tags": 70
+    },
+    {
+      "name": "WanGP",
+      "commit": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+      "fsck": "PASS",
+      "tree": "6026f33d57029ca7939a60553ffa64c269b8abf0",
+      "heads": 7,
+      "tags": 17
+    },
+    {
+      "name": "ComfyUI",
+      "commit": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+      "fsck": "PASS",
+      "tree": "46db9730fae9ac4c8aa310611ca5e19bebdd9e40",
+      "heads": 787,
+      "tags": 245
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": "Leo, verify on Windows",
+  "os": "Windows 10 Pro 22H2",
+  "cpu": "i7-13700KF",
+  "gpu": "RTX 4080",
+  "vram_gib": 16,
+  "ram_gib": 32,
+  "ssd_nominal_gb": 1024,
+  "psu_w_unconfirmed": 850,
+  "gpu_concurrency": 1
+}

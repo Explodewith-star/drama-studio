@@ -1,0 +1,56 @@
+{
+  "changed": "line17",
+  "base_edges": [
+    [
+      "line17",
+      "wav17"
+    ],
+    [
+      "line17",
+      "srt17"
+    ],
+    [
+      "srt17",
+      "cut"
+    ],
+    [
+      "wav17",
+      "cut"
+    ],
+    [
+      "v14",
+      "cut"
+    ],
+    [
+      "v16",
+      "cut"
+    ],
+    [
+      "v17",
+      "cut"
+    ],
+    [
+      "cut",
+      "master"
+    ]
+  ],
+  "lip_edges": [
+    [
+      "wav17",
+      "v17"
+    ]
+  ],
+  "post_expected": [
+    "wav17",
+    "srt17",
+    "cut",
+    "master"
+  ],
+  "lip_expected": [
+    "wav17",
+    "srt17",
+    "v17",
+    "cut",
+    "master"
+  ]
+}

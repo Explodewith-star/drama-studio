@@ -1,0 +1,47 @@
+{
+  "type": "example",
+  "state": "draft",
+  "project": "Apartment-Pilot-v01",
+  "episode_id": "E001",
+  "release_no": 1,
+  "platform_revision": null,
+  "story_revision": null,
+  "timeline_revision": null,
+  "model_sha": null,
+  "template_sha": null,
+  "selected": [
+    {
+      "source_shot": "14",
+      "shot_id": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "source_shot": "16",
+      "shot_id": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "source_shot": "17",
+      "shot_id": null,
+      "version": null,
+      "sha256": null
+    }
+  ],
+  "media": [
+    {
+      "role": "master",
+      "rel": "pilot-v01.mp4",
+      "sha256": null
+    },
+    {
+      "role": "subtitles",
+      "rel": "pilot-v01.srt",
+      "sha256": null
+    }
+  ],
+  "rights_check": null,
+  "review_id": null,
+  "approved_by": null
+}

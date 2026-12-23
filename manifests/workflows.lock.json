@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "relative": "plan/04-Contracts/ComfyUI/14.api.json",
+      "sha256": "4149703ed7a0071de9101c503653f292a9eeb4911c3b924ec586759ec7643179",
+      "name": "14.api.json"
+    },
+    {
+      "relative": "plan/04-Contracts/ComfyUI/16.api.json",
+      "sha256": "c8c4909576f27cb00ba47d9ad0956bf562c9baf3d2d5c09d7ee8e5aad316487b",
+      "name": "16.api.json"
+    },
+    {
+      "relative": "plan/04-Contracts/ComfyUI/17.api.json",
+      "sha256": "76f850d90d47639db010479c381bf738867bd30da7889d35c62a540551a894ca",
+      "name": "17.api.json"
+    },
+    {
+      "relative": "plan/04-Contracts/ComfyUI/arcreel.endpoint.json",
+      "sha256": "c16de8f1150518f50265bd35e6265b748ad84ac5b8368255f840f23ee1174d85",
+      "name": "arcreel.endpoint.json"
+    }
+  ]
+}

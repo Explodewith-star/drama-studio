@@ -1,0 +1,25 @@
+{
+  "series": "jade-screen",
+  "operation_id": "draft-150-1",
+  "base_revision": 0,
+  "changes": [
+    {
+      "view": "actor:hero",
+      "subject": "jade",
+      "field": "purpose",
+      "position": 150002010,
+      "occurrence": 3001001,
+      "attitude": "fact",
+      "op": "set",
+      "value": "开启秘境",
+      "expected": 0,
+      "evidence": {
+        "doc_id": "screen-E150",
+        "version": "r1",
+        "start": 18,
+        "end": 26,
+        "sha256": "REPLACE_WITH_APPROVED_SOURCE_DIGEST"
+      }
+    }
+  ]
+}

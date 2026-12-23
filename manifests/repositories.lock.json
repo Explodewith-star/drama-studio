@@ -1,0 +1,79 @@
+{
+  "captured": "2026-12-23",
+  "repositories": [
+    {
+      "name": "ArcReel",
+      "upstream": "https://github.com/ArcReel/ArcReel.git",
+      "private": "https://github.com/Explodewith-star/drama-arcreel.git",
+      "default_branch": "main",
+      "captured_head": "53f3b20e5c011bd8777cefdea27e08c12727b52d",
+      "version": "v0.40.0",
+      "commit": "199a2831a976dd4f3d98f0ecb459f532adbfb6ae",
+      "tree": "624b7e29695b952a608e8220c995a223357ebab5",
+      "licenses": {
+        "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+        "NOTICE": "8b131d59033fb5ab158ed834c4a36c276c28d3c224fdbdb64198a0b2c82c5375",
+        "LICENSES/GPL-3.0-or-later.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      },
+      "dependencies": {
+        "pyproject.toml": "0e36af0fd8fc0afb43161fffc87d1b8f47b99db25d845d5e1ab918b10a1f593c",
+        "uv.lock": "69f0e797ab9c5d5d67ae129ff9595803a4dc51c1c894be343b8a2dd2a7141a9e",
+        "frontend/pnpm-lock.yaml": "28ea07cb9c6a085104ecf7b0b7c5feeb2ab140a454ef93619aef6da0bd49f9ca"
+      },
+      "status": "candidate",
+      "lfs": false,
+      "submodules": [],
+      "heads": 78,
+      "tags": 70,
+      "reachable_commits": 3488,
+      "files_at_pin": 4225
+    },
+    {
+      "name": "WanGP",
+      "upstream": "https://github.com/deepbeepmeep/WanGP.git",
+      "private": "https://github.com/Explodewith-star/drama-wangp.git",
+      "default_branch": "main",
+      "captured_head": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+      "version": "snapshot 2026-12-23",
+      "commit": "57dacc42903f0e7e7bff46c771edf6f232d5a801",
+      "tree": "6026f33d57029ca7939a60553ffa64c269b8abf0",
+      "licenses": {
+        "LICENSE.txt": "67c8e68389c945423c560c13936f0a960e5d2ffdcc5bb2ded4122fe1b095960f"
+      },
+      "dependencies": {
+        "requirements.txt": "3d985a715af5fcc152ddb25f567c90c48ef7455772626b741231fc3bf60d5da2"
+      },
+      "status": "comparison-only",
+      "lfs": false,
+      "submodules": [],
+      "heads": 7,
+      "tags": 17,
+      "reachable_commits": 2031,
+      "files_at_pin": 4554
+    },
+    {
+      "name": "ComfyUI",
+      "upstream": "https://github.com/Comfy-Org/ComfyUI.git",
+      "private": "https://github.com/Explodewith-star/drama-comfyui.git",
+      "default_branch": "master",
+      "captured_head": "908b255d84823bcd8449ce149bdd1ef3706a6490",
+      "version": "v0.49.3",
+      "commit": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
+      "tree": "46db9730fae9ac4c8aa310611ca5e19bebdd9e40",
+      "licenses": {
+        "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      },
+      "dependencies": {
+        "requirements.txt": "a765a002a90705e9a96bff5b5134dfae149077bde4b84d2130dcbfb5d148b6c3",
+        "pyproject.toml": "ed3d14ba705e4660dd06386162465cb0a9364313343f8a12a025e1004485cdfc"
+      },
+      "status": "candidate",
+      "lfs": false,
+      "submodules": [],
+      "heads": 787,
+      "tags": 245,
+      "reachable_commits": 11838,
+      "files_at_pin": 1404
+    }
+  ]
+}

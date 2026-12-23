@@ -1,0 +1,37 @@
+{
+  "project": "Apartment-Pilot-v01",
+  "format": "16:9",
+  "cast": {
+    "FISH": "cast-fish.png",
+    "DOUBAO": "cast-doubao.png"
+  },
+  "shots": [
+    {
+      "id": "14",
+      "seconds": 5,
+      "speaker": "FISH",
+      "dialogue": "我的米饭呢？",
+      "image": "14.png",
+      "audio": "14.wav",
+      "prompt": "上海公寓停电后的月光，立体 Q 版，固定机位。中近景。大肥鱼的指尖停在白色电饭煲按钮旁，先眨眼，再低头问，最后抬眼。蓝鲸发饰与锅盖保持稳定。画面不绘制文字。"
+    },
+    {
+      "id": "16",
+      "seconds": 5,
+      "speaker": "FISH",
+      "dialogue": "我的第二锅啊！",
+      "image": "16.png",
+      "audio": "16.wav",
+      "prompt": "上海公寓停电后的月光，立体 Q 版，固定机位。同一房间。大肥鱼将电饭煲抱近，仰头委屈地喊，头发随动作轻摆。锅盖始终闭合。画面不绘制文字。"
+    },
+    {
+      "id": "17",
+      "seconds": 5,
+      "speaker": "DOUBAO",
+      "dialogue": "宝子，你别怕！",
+      "image": "17.png",
+      "audio": "17.wav",
+      "prompt": "上海公寓停电后的月光，立体 Q 版，固定机位。双人中景。右边戴红围巾的豆包轻拍左边大肥鱼的肩膀，只有豆包说话。大肥鱼抱锅抽泣，不开口。画面不绘制文字。"
+    }
+  ]
+}

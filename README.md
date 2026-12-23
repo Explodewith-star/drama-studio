@@ -1,2 +1,17 @@
-# drama-studio
-AI 短剧生产系统 · 项目总控、版本清单、执行脚本与桌面端 Codex 交接
+# Drama Studio · AI 短剧生产系统
+
+面向 Leo 的单机短剧生产主工程。首个验证项目是《AI 公寓》。制作工作台为 ArcReel，ComfyUI 负责本机推理。WanGP 只用于画质对照与回退。
+
+**接手顺序**　先读 [进度](PROJECT_STATUS.md)、[当前任务](CURRENT_TASK.md) 和 [桌面交接](HANDOVER.md)。工程纪律见 [AGENTS](AGENTS.md)。
+
+| 要找什么 | 入口 |
+|---|---|
+| 总体决策与架构 | [V1.1 总方案](plan/01-Plan/PLAN.md) · [架构图](plan/01-Plan/architecture.png) · [变更原因](DECISIONS.md) |
+| 各阶段任务 | [路线图](ROADMAP.md) · [工单](plan/06-Handoff/QUEUE.md) · [验收表](plan/05-QA/cases.csv) |
+| 固定版本 | [版本矩阵](VERSION_MATRIX.md) · [仓库锁](manifests/repositories.lock.json) · [许可](LICENSE-INVENTORY.md) |
+| 部署、升级和恢复 | [脚本用法](scripts/README.md) · [运行报告](TEST_REPORT.md) · [已知问题](KNOWN_ISSUES.md) |
+| 开发 | [工程总则](plan/03-Engineering/BASE.md) · [接口](contracts/README.md) · [测试](tests/README.md) |
+
+本仓只保存制片资料、工作流、测试、契约和来源记录。第三方上游分别管理。模型、声音、定妆图与试拍视频不进 Git。桌面端使用 Leo 的完整 v1.1 执行包作为本地素材源，核对 [原件摘要](manifests/original-plan.sha256)。不要把整个解压目录拖进仓库。
+
+[变更记录](CHANGELOG.md) · [第三方说明](THIRD-PARTY-NOTICES.md) · [状态数据](manifests/status.json)
