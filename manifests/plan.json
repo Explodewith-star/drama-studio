@@ -1,0 +1,405 @@
+{
+  "version": "1.2",
+  "sequence": [
+    "S0",
+    "S1",
+    "S1A",
+    "S1B",
+    "S2",
+    "S2B",
+    "S2C",
+    "S2A",
+    "S3",
+    "S3A",
+    "S4",
+    "S4A",
+    "S5"
+  ],
+  "tasks": [
+    {
+      "id": "Z01",
+      "stage": "S0",
+      "requires": [],
+      "result": "私仓许可与本地恢复",
+      "cases": [
+        "S0-01",
+        "S0-02",
+        "S0-03"
+      ]
+    },
+    {
+      "id": "A01",
+      "stage": "S1",
+      "requires": [
+        "Z01"
+      ],
+      "result": "预检",
+      "cases": [
+        "S1-01"
+      ]
+    },
+    {
+      "id": "A02",
+      "stage": "S1",
+      "requires": [
+        "A01"
+      ],
+      "result": "首镜交Leo",
+      "cases": [
+        "S1-02"
+      ]
+    },
+    {
+      "id": "A03",
+      "stage": "S1",
+      "requires": [
+        "A02"
+      ],
+      "result": "三镜初剪",
+      "cases": [
+        "S1-03"
+      ]
+    },
+    {
+      "id": "A04",
+      "stage": "S1",
+      "requires": [
+        "A03"
+      ],
+      "result": "双引擎等质盲评",
+      "cases": [
+        "S1-04"
+      ]
+    },
+    {
+      "id": "A05",
+      "stage": "S1",
+      "requires": [
+        "A03"
+      ],
+      "result": "离线恢复",
+      "cases": [
+        "S1-05"
+      ]
+    },
+    {
+      "id": "B01",
+      "stage": "S1A",
+      "requires": [
+        "A03"
+      ],
+      "result": "隔离空项目",
+      "cases": [
+        "S1A-01"
+      ]
+    },
+    {
+      "id": "B02",
+      "stage": "S1A",
+      "requires": [
+        "B01"
+      ],
+      "result": "双版本选用和导出",
+      "cases": [
+        "S1A-02"
+      ]
+    },
+    {
+      "id": "B03",
+      "stage": "S1A",
+      "requires": [
+        "B02"
+      ],
+      "result": "恢复及工作台采用决定",
+      "cases": [
+        "S1A-03"
+      ]
+    },
+    {
+      "id": "V01",
+      "stage": "S1B",
+      "requires": [
+        "A03"
+      ],
+      "result": "角色和空间",
+      "cases": [
+        "S1B-01",
+        "S1B-02"
+      ]
+    },
+    {
+      "id": "V02",
+      "stage": "S1B",
+      "requires": [
+        "V01"
+      ],
+      "result": "新首帧及授权回退",
+      "cases": [
+        "S1B-03",
+        "S1B-04"
+      ]
+    },
+    {
+      "id": "C01",
+      "stage": "S2",
+      "requires": [
+        "B03"
+      ],
+      "result": "绑定预览",
+      "cases": [
+        "S2-01"
+      ]
+    },
+    {
+      "id": "C02",
+      "stage": "S2",
+      "requires": [
+        "C01"
+      ],
+      "result": "真实连接和取件",
+      "cases": [
+        "S2-02"
+      ]
+    },
+    {
+      "id": "C03",
+      "stage": "S2",
+      "requires": [
+        "C02"
+      ],
+      "result": "回存选版",
+      "cases": [
+        "S2-03"
+      ]
+    },
+    {
+      "id": "C04",
+      "stage": "S2",
+      "requires": [
+        "C03"
+      ],
+      "result": "中断并发与对账",
+      "cases": [
+        "S2-04",
+        "S2-05"
+      ]
+    },
+    {
+      "id": "M01",
+      "stage": "S2B",
+      "requires": [
+        "C04",
+        "V02"
+      ],
+      "result": "音色与两种对白",
+      "cases": [
+        "S2B-01",
+        "S2B-02"
+      ]
+    },
+    {
+      "id": "M02",
+      "stage": "S2B",
+      "requires": [
+        "M01"
+      ],
+      "result": "动态剪辑及返工",
+      "cases": [
+        "S2B-03",
+        "S2B-04"
+      ]
+    },
+    {
+      "id": "T01",
+      "stage": "S2C",
+      "requires": [
+        "M02",
+        "A04",
+        "A05"
+      ],
+      "result": "新剧本与预算预审",
+      "cases": [
+        "S2C-01"
+      ]
+    },
+    {
+      "id": "T02",
+      "stage": "S2C",
+      "requires": [
+        "T01"
+      ],
+      "result": "试播与指定返工",
+      "cases": [
+        "S2C-02",
+        "S2C-03"
+      ]
+    },
+    {
+      "id": "T03",
+      "stage": "S2C",
+      "requires": [
+        "T02"
+      ],
+      "result": "复盘与Leo决策",
+      "cases": [
+        "S2C-04"
+      ]
+    },
+    {
+      "id": "P01",
+      "stage": "S2A",
+      "requires": [
+        "T03"
+      ],
+      "result": "组件评估和退出路径",
+      "cases": [
+        "S2A-01",
+        "S2A-02",
+        "S2A-03"
+      ]
+    },
+    {
+      "id": "D01",
+      "stage": "S3",
+      "requires": [
+        "P01"
+      ],
+      "result": "事实审批",
+      "cases": [
+        "S3-01"
+      ]
+    },
+    {
+      "id": "D02",
+      "stage": "S3",
+      "requires": [
+        "D01"
+      ],
+      "result": "视角和回放",
+      "cases": [
+        "S3-02",
+        "S3-03"
+      ]
+    },
+    {
+      "id": "D03",
+      "stage": "S3",
+      "requires": [
+        "D02"
+      ],
+      "result": "20集120题",
+      "cases": [
+        "S3-04",
+        "S3-05"
+      ]
+    },
+    {
+      "id": "W01",
+      "stage": "S3A",
+      "requires": [
+        "D03"
+      ],
+      "result": "原著覆盖与任务恢复",
+      "cases": [
+        "S3A-01",
+        "S3A-02"
+      ]
+    },
+    {
+      "id": "W02",
+      "stage": "S3A",
+      "requires": [
+        "W01"
+      ],
+      "result": "编剧和盲审",
+      "cases": [
+        "S3A-03",
+        "S3A-04"
+      ]
+    },
+    {
+      "id": "E01",
+      "stage": "S4",
+      "requires": [
+        "W02"
+      ],
+      "result": "三类差异",
+      "cases": [
+        "S4-01",
+        "S4-02",
+        "S4-03"
+      ]
+    },
+    {
+      "id": "E02",
+      "stage": "S4",
+      "requires": [
+        "E01"
+      ],
+      "result": "返工及过期处理",
+      "cases": [
+        "S4-04"
+      ]
+    },
+    {
+      "id": "R01",
+      "stage": "S4A",
+      "requires": [
+        "E02"
+      ],
+      "result": "持续执行与质检",
+      "cases": [
+        "S4A-01",
+        "S4A-02"
+      ]
+    },
+    {
+      "id": "R02",
+      "stage": "S4A",
+      "requires": [
+        "R01"
+      ],
+      "result": "经验、看板和暂停",
+      "cases": [
+        "S4A-03",
+        "S4A-04",
+        "S4A-05"
+      ]
+    },
+    {
+      "id": "F01",
+      "stage": "S5",
+      "requires": [
+        "R02"
+      ],
+      "result": "容量与联合恢复",
+      "cases": [
+        "S5-01",
+        "S5-02"
+      ]
+    },
+    {
+      "id": "F02",
+      "stage": "S5",
+      "requires": [
+        "F01"
+      ],
+      "result": "预算及停派",
+      "cases": [
+        "S5-04"
+      ]
+    },
+    {
+      "id": "F03",
+      "stage": "S5",
+      "requires": [
+        "F02"
+      ],
+      "result": "逐批交付",
+      "cases": [
+        "S5-03",
+        "S5-05"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,3 @@
-# S1 · 工作入口
+# S1 · 三镜试拍与对照
 
-[执行手册](../../plan/02-Runbooks/S1.md) · [验收矩阵](../../plan/05-QA/cases.csv) · [当前状态](../../PROJECT_STATUS.md)
+首镜、三镜、画质对照与环境封存。详见 [执行](../../plan/02-Runbooks/S1.md) · [开发](../../plan/03-Engineering/BASE.md) · [任务](../../plan/06-Handoff/QUEUE.md) · [验收](../../plan/05-QA/cases.csv) · [状态](../../PROJECT_STATUS.md)

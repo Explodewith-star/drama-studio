@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stage": "S0",
   "owner": "Explodewith-star",
   "local_source": "verified",
@@ -7,9 +7,21 @@
   "remote": "4_private_repositories_3_imports_complete",
   "windows": "not_run",
   "gpu": "not_run",
-  "next": "Desktop Git verification, hardware preflight and S1 shot 14 after deployment authorization",
+  "next": "Z01 private Git and local restore, then A01/A02 on authorized Windows PC. Stop for Leo after shot 14.",
   "cloud_s0": "delivered",
   "private_full_ref_check": "pending_desktop_git_auth",
   "refs_to_check": 1207,
-  "remote_evidence": "docs/acceptance/github.json"
+  "remote_evidence": "docs/acceptance/github.json",
+  "plan_version": "1.2",
+  "task": "Z01",
+  "new_stages": {
+    "S1B": "planned",
+    "S2B": "planned",
+    "S2C": "planned",
+    "S3A": "planned",
+    "S4A": "planned"
+  },
+  "plan": "manifests/plan.json",
+  "pilot": "not_run",
+  "production": "not_released"
 }

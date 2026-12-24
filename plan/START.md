@@ -1,40 +1,25 @@
-# AI 短剧生产系统｜v1.1 · ComfyUI 版
+# Drama Studio v1.2 · 2026-12-24
 
-**Leo /《AI 公寓》　2026-12-23**　完整解压到 Windows 短路径。不要从压缩软件内直接启动。运行记录和工程保存在包外。v1.0 原版独立留存。
+先读 [当前任务](../CURRENT_TASK.md)、[桌面交接](../HANDOVER.md)、[工程约定](../AGENTS.md) 和 [本目录约定](AGENTS.md)。当前进度见 [状态](../PROJECT_STATUS.md)。本版更新方案，新增模块尚待开发和验收。
 
-[当前交接与仓库说明](../HANDOVER.md)　·　[总方案与架构图](01-Plan/PLAN.md)　·　[源码与执行约定](AGENTS.md)
+|阶段|目标|签收依据|工作入口|
+|---|---|---|---|
+| S0 | 源码与本机恢复 | 私仓引用、恢复记录与许可 | [执行](02-Runbooks/S0.md) · [开发](03-Engineering/BASE.md) |
+| S1 | 三镜试拍与对照 | 首镜、三镜、画质对照与环境封存 | [执行](02-Runbooks/S1.md) · [开发](03-Engineering/BASE.md) |
+| S1A | 工作台选版 | 双版本切换与恢复 | [执行](02-Runbooks/S1A.md) · [开发](03-Engineering/BASE.md) |
+| S1B | 角色、场景与关键帧 | 跨机位样本与可复用首帧 | [执行](02-Runbooks/S1B.md) · [开发](03-Engineering/S1B.md) |
+| S2 | 原生回传 | 真实取件、单卡串行与恢复 | [执行](02-Runbooks/S2.md) · [开发](03-Engineering/S2.md) |
+| S2B | 声音、口型与剪辑 | 动态时间线及两种对白路径 | [执行](02-Runbooks/S2B.md) · [开发](03-Engineering/S2B.md) |
+| S2C | 单集试生产 | 完整试播、指定返工与成本报告 | [执行](02-Runbooks/S2C.md) · [开发](03-Engineering/S2C.md) |
+| S2A | 记忆与图组件准入 | 按试播缺口选型与退出 | [执行](02-Runbooks/S2A.md) · [开发](03-Engineering/S2A.md) |
+| S3 | 剧情记忆 | 20集、120题与隔离回放 | [执行](02-Runbooks/S3.md) · [开发](03-Engineering/S3.md) |
+| S3A | 小说改编与编剧 | 原著覆盖、可续写任务与创作盲审 | [执行](02-Runbooks/S3A.md) · [开发](03-Engineering/S3A.md) |
+| S4 | 依赖与局部返工 | 三类改稿、过期拦截与回退 | [执行](02-Runbooks/S4.md) · [开发](03-Engineering/S4.md) |
+| S4A | 持续执行与质检 | 断会话演练、三级审核、经验库与看板 | [执行](02-Runbooks/S4A.md) · [开发](03-Engineering/S4A.md) |
+| S5 | 分批生产与交付 | 联合恢复与逐集签收 | [执行](02-Runbooks/S5.md) · [开发](03-Engineering/S5.md) |
 
-## 版本提醒
+## 材料和操作目录
 
-仓库版请先读 [根目录交接](../HANDOVER.md)。本文件保留原执行包说明，当前进度以仓库根文档为准。隐私媒体、旧环境附件、离线 HTML 与 PDF 在 Leo 的 v1.1 ZIP 中。下列原始命令在本机完整解压包目录执行。
+Git 仓根目录执行 `python -B -m unittest discover -s tests -v`。原始 v1.1 ZIP 是独立素材基准。只在完整解压包根运行 `python -B 08-Tools/verify.py` 和 `python -B 07-Evidence/Pilot/tools/check.py verify`。仓库 plan 目录无原始媒体，切勿用修改后的计划覆盖旧包再验证。执行顺序和部署路径采用仓库最新版。
 
-## 首轮指令模板
-
-> 以本包 START.md 为入口，先读 AGENTS.md、01-Plan/PLAN.md 和 02-Runbooks/S0.md。首次只做 S0 本地基线与 S1 的 ComfyUI 单镜预检和试拍。先检查已有环境和原件，在包外建立工作区。用第 14 镜生成约 5 秒新视频，给我看原片、峰值与报告，等我确认再扩展 16、17。授权范围内可准备本地源码副本，不向任何远程仓库推送，不付费，不发布，不并行启动重模型。未完成对照时明确写“等质未验”。记录阻塞和下一步，不能编造签收或重复投递未知任务。
-
-## 执行顺序
-
-| 单元 | 操作手册 | 详细依据 |
-|---|---|---|
-| S0 | [源码与环境基线](02-Runbooks/S0.md) | [工程总则](03-Engineering/BASE.md) |
-| S1 | [ComfyUI 试拍](02-Runbooks/S1.md) | [质量对照](05-QA/BLIND.md) · [试拍单](06-Handoff/PILOT.md) |
-| S1A | [ArcReel 隔离验证](02-Runbooks/S1A.md) | [上游与许可](07-Evidence/SOURCES.md) |
-| S2 | [原生工作流联调](02-Runbooks/S2.md) | [绑定和对账规格](03-Engineering/S2.md) |
-| S2A | [开源组件选型](02-Runbooks/S2A.md) | [组件适配规格](03-Engineering/S2A.md) |
-| S3 | [剧情记忆](02-Runbooks/S3.md) | [开发文档](03-Engineering/S3.md) |
-| S4 | [局部返工](02-Runbooks/S4.md) | [开发文档](03-Engineering/S4.md) |
-| S5 | [批量交付](02-Runbooks/S5.md) | [开发文档](03-Engineering/S5.md) |
-
-[验收矩阵](05-QA/cases.csv)　·　[工作拆分](06-Handoff/QUEUE.md)　·　[交接单](06-Handoff/HANDOFF.md)　·　[接口文件](04-Contracts/README.md)　·　[恢复演练](05-QA/OPERATIONS.md)
-
-包根目录可用 Python 3.10+ 标准库执行以下离线校验。
-
-```powershell
-python -B 08-Tools/verify.py
-python -B 08-Tools/scenarios.py
-python -B 07-Evidence/Pilot/tools/check.py verify
-```
-
-首轮无需打开 WanGP 对照压缩包。交付物含设计、工作流样例、素材与工具，不含模型、平台安装包、凭据或实际 MP4。接口定义通过与真机验收分开记录。
-
-[本次验证记录及复查入口](07-Evidence/VALIDATION.md)
+[总方案](01-Plan/PLAN.md) · [任务清单](06-Handoff/QUEUE.md) · [接口](04-Contracts/V12.md) · [用例](05-QA/cases.csv) · [阶段交接](06-Handoff/HANDOFF.md) · [历史验证](07-Evidence/VALIDATION.md)

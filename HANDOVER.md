@@ -1,4 +1,6 @@
-# 给 Windows 桌面端 Codex 的交接单
+# Windows 桌面端 Codex 交接单 · v1.2 · 2026-12-24
+
+**本轮只接 Z01 → A01 → A02，止于第 14 镜人工确认。** 计划版本与素材基准分开。请用本仓 [路线图](ROADMAP.md)、[任务依赖](plan/06-Handoff/QUEUE.md) 和 [验收表](plan/05-QA/cases.csv)。本机 v1.1 原包只提供试拍媒体、基准工作流、素材校验与配套脚本。旧包的推荐安装路线和排期已被替代。新增阶段的文档不代表可运行模块。
 
 **起点**　先查 [项目进度](PROJECT_STATUS.md)、[未决事项](KNOWN_ISSUES.md) 与 [当前任务](CURRENT_TASK.md)。云端已创建四个独立私仓并完成源码导入。收到 Leo 的本机部署任务后，先完成 S0 本机恢复，再做 S1 首镜。Windows 10 Pro 22H2、i7-13700KF、RTX 4080 16GB、32GB RAM，供电约 850W 未核实。
 
@@ -12,6 +14,8 @@ if ($LASTEXITCODE) { throw 'Check GitHub account access' }
 Set-Location .\drama-studio
 git rev-parse HEAD
 git status --short --branch
+python -B scripts/project_status.py
+if ($LASTEXITCODE) { throw 'Check Python and repository version' }
 python -B scripts/audit_refs.py
 if ($LASTEXITCODE) { throw 'Record ref differences before using private copies' }
 ```
@@ -30,6 +34,7 @@ if ($LASTEXITCODE) { throw 'Record ref differences before using private copies' 
 $Work = 'D:\DramaWork'
 .\scripts\bootstrap.ps1 -Work $Work
 python -B -m unittest discover -s tests -v
+if ($LASTEXITCODE) { throw 'Review failed checks before setup' }
 python -B scripts/clone_repositories.py --sources "$Work\sources" --only ComfyUI
 if ($LASTEXITCODE) { throw 'Check GitHub access or use the verified offline recovery' }
 python -B scripts/verify_sources.py --sources "$Work\sources" --only ComfyUI
@@ -40,6 +45,15 @@ Write-Output $Sha
 ```
 
 脚本默认使用系统 Git 已有认证。私有 Git 操作不可用时不向第三方发送凭证。离线备份在本地新目录核对 manifests/backup.sha256，随后 `git clone --bare <路径>\ComfyUI.bundle <工作目录>\sources\ComfyUI.git`，执行同一个 verify_sources 命令。使用此路径时跳过 clone_repositories。ArcReel 到 S1A 前准备，WanGP 到等质对照时准备。
+
+完成 [Z01 恢复](plan/02-Runbooks/S0.md) 后记录未实测组件。新建独立工作分支，变更先合入 develop。下列目录务必区分清楚。
+
+| 操作 | 工作目录 | 成功证据 |
+|---|---|---|
+| 仓库脚本与测试 | drama-studio 根 | 计划 1.2、主仓 SHA、引用及用例结果 |
+| 原件校验、固定三镜脚本 | 完整 v1.1 解压包根 | 原始清单与媒体校验结果 |
+| 安装与启动 | 独立工作盘的 lab 和 venv | 锁定源码、CUDA 和节点信息 |
+| 记录与媒体 | 外部工作盘 records 和 media | 新 run_id、输出摘要、可回退点 |
 
 ## 3　只生成首镜
 
@@ -53,3 +67,9 @@ Write-Output $Sha
 ## 5　每次同步
 
 在 develop 派生的任务分支提交脱敏记录。更新 PROJECT_STATUS.md、CURRENT_TASK.md、HANDOVER.md、TEST_REPORT.md 及 manifests/status.json。记录日期、执行人、工单、分支和提交、实际命令与退出码、产物摘要、已知问题及下一步。若遇到错误，保留原日志于外部 records 目录，仓库只收录脱敏摘要。已有任务先恢复状态，不重复提交推理。提交前确认暂存区没有媒体、令牌或模型，审核后合入 main。
+
+## 6　后续任务切换
+
+1. 收到 Leo 首镜认可才做 A03。通过后分别排 A04 盲评、[A05 离线恢复](plan/05-QA/OFFLINE.md)、B01 工作台与 [V01 视觉](plan/02-Runbooks/S1B.md)，重任务不得同时运行。
+2. 仅工作台签收后运行 C01–C04。C04 和 V02 汇合做 [M01–M02](plan/02-Runbooks/S2B.md)。M02、A04、A05 都通过且获试播授权后做 [T01–T03](plan/02-Runbooks/S2C.md)。先交新剧本 60–90 秒试播与一次局部返工。
+3. T03 签收后进入 S2A、S3、[S3A](plan/02-Runbooks/S3A.md)、S4、[S4A](plan/02-Runbooks/S4A.md)、S5。按 [任务 JSON](manifests/plan.json) 检查前置和签收，不单按字母排序。旧会话如果已产出有效成果，先补证和映射，不重复出片。

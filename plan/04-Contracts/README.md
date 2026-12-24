@@ -30,3 +30,5 @@ WHERE op='set' ORDER BY subject,field_name;
 ```
 
 落地还需补充角色与文档引用验证、状态转换审计、事务时审批版本复查、权限、过期策略和数据迁移脚本。主线不复制或更新 ArcReel 内部表。
+
+[v1.2 新阶段数据接口与样例](V12.md) · [任务依赖 JSON](../../manifests/plan.json)

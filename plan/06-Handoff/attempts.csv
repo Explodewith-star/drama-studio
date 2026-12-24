@@ -1,0 +1,1 @@
+﻿project_id,episode_id,shot_id,run_id,event_id,operation_id,take,revision,shot_type,model_rev,profile_sha,input_sha,seed,output_sha,started_utc,ended_utc,gpu_minutes,human_minutes,wait_minutes,interventions,amount,currency,bytes_added,status,severity,defect,timecode,decision,reason,reviewer

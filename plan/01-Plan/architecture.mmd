@@ -1,28 +1,36 @@
 flowchart TD
-    U["Leo 制片人"] --> D["Dot 安安"]
-    U --> C["桌面端 Codex"]
-    D --> X["创作交接与 AI 工具接口"]
-    C --> X
-    X --> A["ArcReel"]
-    subgraph PLATFORM["已有平台能力"]
-        A --> P["项目与剧集管理"]
-        A --> F["分镜管理"]
-        A --> S["数字资产管理"]
-        A --> T["生产任务队列"]
-        A --> V["版本与剪辑管理"]
-    end
-    subgraph CUSTOM["剧情扩展与原生接入"]
-        M["Story Memory 长期剧情记忆"]
-        R["Story Dependency 剧情依赖分析"]
-        B["ArcReel 原生 ComfyUI 接口"]
-    end
-    P <--> M
-    F <--> R
-    S <--> R
-    T --> B
-    M --> DB[("PostgreSQL")]
-    R --> DB
-    B --> W["ComfyUI"]
-    W --> GPU["RTX 4080"]
-    GPU --> S
-    V --> E["成片交付"]
+  subgraph author["创作与记忆"]
+    src["原著与简报"] --> adapt["事件映射与分集"]
+    adapt --> text["Dot 文件交接或获准适配器"]
+    mem["S3 视角记忆"] --> text
+    text --> script["导演拆镜与人审"]
+    script -->|批准事实| mem
+    mem --> change["S4 改稿影响预演"]
+    change -->|批准范围| script
+  end
+  script --> desk["ArcReel 选版与原生任务"]
+  subgraph media["资产与制作"]
+    desk --> art["S1B 角色、场景与首帧"]
+    desk --> sound["S2B 配音与实测时长"]
+    art --> render["ComfyUI 视频"]
+    sound -->|对白镜长| render
+    render --> sync["后配或口型驱动"]
+    sound --> sync
+    sync --> edit["工作台或 FFmpeg 分轨剪辑"]
+  end
+  edit --> qc["技术检查、视觉建议与人工复核"]
+  qc -->|退回| change
+  qc -->|通过| pilot["S2C 独立试播"]
+  qc -->|正式流程| seal["S5 逐集签收与封存"]
+  pilot -->|缺口| eval["S2A 组件验证"]
+  eval --> mem
+  subgraph ctrl["执行与存储"]
+    worker["单一 Worker 与单卡名额"] --> log["回执对账与事件"]
+    log --> dash["S4A 看板、提醒与经验"]
+    log --> storage["业务库与外部媒体备份"]
+  end
+  desk --> worker
+  worker -.串行执行.-> render
+  qc --> log
+  dash -.建议待审.-> script
+  seal --> storage

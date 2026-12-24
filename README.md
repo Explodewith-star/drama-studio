@@ -2,11 +2,15 @@
 
 面向 Leo 的单机短剧生产主工程。首个验证项目是《AI 公寓》。制作工作台为 ArcReel，ComfyUI 负责本机推理。WanGP 只用于画质对照与回退。
 
+**v1.2 · 2026-12-24**　[13 阶段路线](ROADMAP.md) · [总方案](plan/01-Plan/PLAN.md) · [执行与开发](plan/START.md) · [验收清单](plan/05-QA/cases.csv)
+
+![从创作到交付的目标架构](plan/01-Plan/architecture.png)
+
 **接手顺序**　先读 [进度](PROJECT_STATUS.md)、[当前任务](CURRENT_TASK.md) 和 [桌面交接](HANDOVER.md)。工程纪律见 [AGENTS](AGENTS.md)。
 
 | 要找什么 | 入口 |
 |---|---|
-| 总体决策与架构 | [V1.1 总方案](plan/01-Plan/PLAN.md) · [架构图](plan/01-Plan/architecture.png) · [变更原因](DECISIONS.md) |
+| 总体决策与架构 | [v1.2 总方案](plan/01-Plan/PLAN.md) · [架构图](plan/01-Plan/architecture.png) · [变更原因](DECISIONS.md) |
 | 各阶段任务 | [路线图](ROADMAP.md) · [工单](plan/06-Handoff/QUEUE.md) · [验收表](plan/05-QA/cases.csv) |
 | 固定版本 | [版本矩阵](VERSION_MATRIX.md) · [仓库锁](manifests/repositories.lock.json) · [许可](LICENSE-INVENTORY.md) |
 | 部署、升级和恢复 | [脚本用法](scripts/README.md) · [运行报告](TEST_REPORT.md) · [已知问题](KNOWN_ISSUES.md) |
@@ -25,4 +29,4 @@
 | [drama-arcreel](https://github.com/Explodewith-star/drama-arcreel) | 工作台 | main | [v0.40.0](https://github.com/Explodewith-star/drama-arcreel/tree/studio-main) |
 | [drama-wangp](https://github.com/Explodewith-star/drama-wangp) | 隔离对照与回退 | main | [对照快照](https://github.com/Explodewith-star/drama-wangp/commit/57dacc42903f0e7e7bff46c771edf6f232d5a801) |
 
-部署按锁定 SHA，首次恢复优先遵循根目录交接单。plan 内为 v1.1 参考手册，旧的公网克隆步骤在私仓就绪后不重复执行。
+部署按锁定 SHA，首次恢复优先遵循根目录交接单。plan 内为 v1.2 当前手册，v1.1 原包只提供基准素材及配套校验工具，旧的公网克隆步骤在私仓就绪后不重复执行。
