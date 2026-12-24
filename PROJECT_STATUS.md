@@ -14,7 +14,7 @@
 
 下表原 S0-01 至 08 改记为 CLOUD-01 至 08，保留原顺序。桌面用例 S0-01、02、03 分别核对 CLOUD-01/02/03、05、08。CLOUD-04/06/07 是主工程、脚本和交接记录。
 
-**当前快照**　云端 S0 源码接管与交接已完成。4 个仓库均为 private。Windows 私仓全量复核、模型下载和试拍尚未执行。
+**2026-12-23 建仓快照**　云端 S0 源码接管与交接已完成。4 个仓库均为 private。Windows 私仓全量复核、模型下载和试拍尚未执行。
 
 | 工单 | 状态 | 证据或余项 |
 |---|---|---|
@@ -38,6 +38,8 @@
 - 2026-12-23　CLOUD-01 至 CLOUD-08 云端收尾。标准库测试增至 5 项。桌面端先运行只读 audit_refs.py，再按 [交接单](HANDOVER.md) 完成 Windows 复核。最新交接版本由 [本文件提交历史](https://github.com/Explodewith-star/drama-studio/commits/main/PROJECT_STATUS.md) 定位。
 
 - 2026-12-24　云端 Codex 在 [S0 基准](https://github.com/Explodewith-star/drama-studio/commit/5a58368b139f95776d36dc60b53da5fa02c3042e) 上编制 v1.2。加入五组执行与开发文档、运行环境恢复、13 阶段架构图、任务与验收映射。修正 B01/B02 和源码安装路线。当前为文档和离线回归，不改变实机签收。提交号见 [当前版本历史](https://github.com/Explodewith-star/drama-studio/commits/main/PROJECT_STATUS.md)。
+
+- 2026-12-24　主仓开源准备。新增 Apache-2.0、NOTICE、第三方范围说明和公开试用步骤。三份上游副本保持私有。后续仅同步脱敏的项目记录。
 
 ## 同步约定
 

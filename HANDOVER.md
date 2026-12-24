@@ -2,7 +2,7 @@
 
 **本轮只接 Z01 → A01 → A02，止于第 14 镜人工确认。** 计划版本与素材基准分开。请用本仓 [路线图](ROADMAP.md)、[任务依赖](plan/06-Handoff/QUEUE.md) 和 [验收表](plan/05-QA/cases.csv)。本机 v1.1 原包只提供试拍媒体、基准工作流、素材校验与配套脚本。旧包的推荐安装路线和排期已被替代。新增阶段的文档不代表可运行模块。
 
-**起点**　先查 [项目进度](PROJECT_STATUS.md)、[未决事项](KNOWN_ISSUES.md) 与 [当前任务](CURRENT_TASK.md)。云端已创建四个独立私仓并完成源码导入。收到 Leo 的本机部署任务后，先完成 S0 本机恢复，再做 S1 首镜。Windows 10 Pro 22H2、i7-13700KF、RTX 4080 16GB、32GB RAM，供电约 850W 未核实。
+**起点**　先查 [项目进度](PROJECT_STATUS.md)、[未决事项](KNOWN_ISSUES.md) 与 [当前任务](CURRENT_TASK.md)。主仓与三个私有源码副本分开管理。以下私仓步骤供维护者使用，普通读者请从 [快速体验](README.md) 开始。收到 Leo 的本机部署任务后，先完成 S0 本机恢复，再做 S1 首镜。Windows 10 Pro 22H2、i7-13700KF、RTX 4080 16GB、32GB RAM，供电约 850W 未核实。
 
 ## 0　进入正确的仓库
 
@@ -66,7 +66,7 @@ Write-Output $Sha
 
 ## 5　每次同步
 
-在 develop 派生的任务分支提交脱敏记录。更新 PROJECT_STATUS.md、CURRENT_TASK.md、HANDOVER.md、TEST_REPORT.md 及 manifests/status.json。记录日期、执行人、工单、分支和提交、实际命令与退出码、产物摘要、已知问题及下一步。若遇到错误，保留原日志于外部 records 目录，仓库只收录脱敏摘要。已有任务先恢复状态，不重复提交推理。提交前确认暂存区没有媒体、令牌或模型，审核后合入 main。
+在 develop 派生的任务分支提交脱敏记录。更新 PROJECT_STATUS.md、CURRENT_TASK.md、HANDOVER.md、TEST_REPORT.md 及 manifests/status.json。记录日期、执行人、工单、分支和提交、实际命令与退出码、产物摘要、已知问题及下一步。若遇到错误，保留原日志于外部 records 目录，仓库只收录脱敏摘要。已有任务先恢复状态，不重复提交推理。主仓按公开范围管理，提交前确认暂存区没有私有素材、个人路径、原始日志、令牌或模型，审核后合入 main。
 
 ## 6　后续任务切换
 
